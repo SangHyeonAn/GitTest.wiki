@@ -67,9 +67,11 @@ _텍스트_
 
 문단 중간에 Code를 넣을 수 있다. 예를 들어 `System.out.println("Hello")` 라고 쓸 수 있다.
 
+[구글](http://www.google.com)
+
 ![트와일라잇](https://github.com/unicorn.png "twilight")
 
 <https://github.com/>  
 [Github](https://github.com/ "깃허브")
 
-[구글](http://www.google.com)
+__\*텍스트\*__
