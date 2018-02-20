@@ -22,3 +22,7 @@ Welcome to the GitTest wiki!
   * 용어 2-1
 
 [구글](www.google.com)
+
+[[HOME]]
+
+[[여기|https://github.com/ansh941/GitTest/wiki/HOME]]
