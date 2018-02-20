@@ -48,3 +48,11 @@ Welcome to the GitTest wiki!
 * *번
 - -번
 + +번
+
+```python
+def func():
+print "Hello"
+print "world"
+pass
+```
+
