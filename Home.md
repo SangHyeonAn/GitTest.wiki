@@ -20,3 +20,5 @@ Welcome to the GitTest wiki!
 * 용어1
 * 용어2
   * 용어 2-1
+
+[구글](www.google.com)
