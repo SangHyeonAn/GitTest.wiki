@@ -64,3 +64,10 @@ __텍스트__
 _텍스트_
 
 *__텍스트__*
+
+문단 중간에 Code를 넣을 수 있다. 예를 들어 `System.out.println("Hello")` 라고 쓸 수 있다.
+
+![트와일라잇](https://github.com/unicorn.png "twilight")
+
+<https://github.com/>
+[Github](https://github.com/ "깃허브")
