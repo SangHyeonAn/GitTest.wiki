@@ -43,6 +43,6 @@ Welcome to the GitTest wiki!
 2. 2번
 3. 3번
 
-* *
-- -
-+ +
+* *번
+- -번
++ +번
