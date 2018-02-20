@@ -24,6 +24,3 @@ Welcome to the GitTest wiki!
 [[HOME]]
 
 [[여기|https://github.com/ansh941/GitTest/wiki/HOME]]를 클릭하세요.
-
-hello world 
-asdf
